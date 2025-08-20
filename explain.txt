@@ -1,0 +1,13 @@
+Big picture (what this script does)
+
+Opens Chrome automatically.
+
+Goes to the IMDb Top 250 page.
+
+Waits until the list is visible.
+
+Reads each movie’s title, year, rating and assigns a rank (1–250).
+
+Saves everything to a spreadsheet file: imdb_top_250.csv.
+
+Closes the browser.
